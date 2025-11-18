@@ -42,7 +42,7 @@ LORA_MODELS=(
 	"https://civitai.com/api/download/models/2329873?type=Model&format=SafeTensor"
 	"https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/LoRAs/Wan22-Lightning/old/Wan2.2-Lightning_I2V-A14B-4steps-lora_HIGH_fp16.safetensors"
 	"https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/LoRAs/Wan22-Lightning/old/Wan2.2-Lightning_I2V-A14B-4steps-lora_LOW_fp16.safetensors"
-	"
+	
 )
 
 VAE_MODELS=(
@@ -55,7 +55,7 @@ ESRGAN_MODELS=(
 DIFFUSION_MODELS=(
 	"https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/resolve/main/I2V/Wan2_2-I2V-A14B-HIGH_fp8_e4m3fn_scaled_KJ.safetensors"
 	"https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/resolve/main/I2V/Wan2_2-I2V-A14B-LOW_fp8_e4m3fn_scaled_KJ.safetensors"
-	"
+	
 )
 
 CONTROLNET_MODELS=(
